@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/jolars/panache-pre-commit
-    rev: v3.19.0
+    rev: v3.20.0
     hooks:
       - id: panache-format
         groups: [format]
